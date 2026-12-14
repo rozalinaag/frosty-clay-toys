@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- stem -->
+  <path d="M23 36 C22 46 20 52 17 57 C17 59 19 60 22 60 H42 C45 60 47 59 47 57 C44 52 42 46 41 36 Z" fill="#fff3dc"/>
+  <path d="M35 38 C36 46 38 53 41 59 H42 C45 60 47 59 47 57 C44 52 42 46 41 36 Z" fill="#f0d9b5"/>
+  <!-- gills -->
+  <ellipse cx="32" cy="38" rx="21" ry="4" fill="#f6e3c2"/>
+  <!-- cap -->
+  <path d="M4 36 C4 17 16 4 32 4 C48 4 60 17 60 36 C60 39 58 40 55 40 H9 C6 40 4 39 4 36 Z" fill="#d62d3a"/>
+  <path d="M60 36 C60 17 48 4 32 4 C54 8 58 24 55 40 C58 40 60 39 60 36 Z" fill="#a82030" opacity=".55"/>
+  <!-- spots -->
+  <circle cx="19" cy="20" r="5.2" fill="#fff"/>
+  <circle cx="34" cy="13" r="4.2" fill="#fff"/>
+  <circle cx="45" cy="25" r="5.6" fill="#fff"/>
+  <circle cx="30" cy="30" r="4" fill="#fff"/>
+  <circle cx="13" cy="33" r="3" fill="#fff"/>
+  <circle cx="50" cy="35" r="2.6" fill="#fff"/>
+  <!-- shine -->
+  <path d="M11 24 C13 15 20 9 27 7" stroke="#fff" stroke-opacity=".45" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</svg>
