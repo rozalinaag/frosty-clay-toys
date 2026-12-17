@@ -1,5 +1,6 @@
 # Frosty Clay Toys
 
+Link - https://frosty-clay-toys.vercel.app 
 Online shop for handmade clay toys and New Year ornaments by master Rozalina Agisheva.
 Built with **Next.js (App Router) + React 19 + TypeScript**.
 
